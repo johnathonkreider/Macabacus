@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Format Cycler</title>
+
+    <!-- Office JavaScript API -->
+    <script type="text/javascript" src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+
+    <!-- For more information on Fluent UI, visit https://developer.microsoft.com/fluentui#/. -->
+    <link rel="stylesheet" href="https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/office-ui-fabric-core/11.1.0/css/fabric.min.css"/>
+
+    <!-- Template styles -->
+    <link href="taskpane.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body class="ms-font-m ms-Fabric">
+    <header class="ms-welcome__header ms-bgColor-neutralLighter">
+        <h1 class="ms-font-su">Format Cycler</h1>
+    </header>
+    <main id="app-body" class="ms-welcome__main">
+        <h2 class="ms-font-xl">Customize Format Cycles</h2>
+
+        <div class="ms-Grid" dir="ltr">
+            <div class="ms-Grid-row">
+                <div class="ms-Grid-col ms-sm12 ms-md12 ms-lg12">
+                    <h3 class="ms-font-l">Cell Fill Color</h3>
+                    <p class="ms-font-m">Define the cycle of fill colors for the selected cells.</p>
+                    <div id="fill-color-cycle" class="cycle-list">
+                        <!-- Color items will be added here dynamically -->
+                    </div>
+                    <div class="ms-TextField">
+                        <input type="color" id="new-fill-color" class="ms-TextField-field" value="#FFFF00">
+                    </div>
+                    <button id="add-fill-color" class="ms-Button">
+                        <span class="ms-Button-label">Add Color</span>
+                    </button>
+                </div>
+            </div>
+            <div class="ms-Grid-row">
+                <div class="ms-Grid-col ms-sm12 ms-md12 ms-lg12">
+                    <button id="save-settings" class="ms-Button ms-Button--primary">
+                        <span class="ms-Button-label">Save Settings</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>
